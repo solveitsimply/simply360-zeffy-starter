@@ -1,0 +1,1 @@
+{"dependencies":{},"description":"Minimal open-source starter for syncing Zeffy donations into Simply360. Not affiliated with Zeffy.","engines":{"node":">=18"},"license":"Apache-2.0","name":"simply360-zeffy-starter","private":false,"scripts":{"start":"node src/index.js","test":"node --test"},"type":"module","version":"0.1.0"}
