@@ -101,10 +101,11 @@ Idempotency-Key format is pinned.
 
 ## A note on the Simply360 SDK
 
-This starter codes against the public `/v1` REST API with `fetch`,
-because `@simply360/sdk` is not yet published to npm. When it is,
-prefer it: it is a typed client over the same API with first-class
-Idempotency-Key support. The swap-in point is isolated in
+This starter codes against the public `/v1` REST API with `fetch`, so
+it stays dependency-free. The official typed client, `@simply360/sdk`,
+is published on npm (`npm install @simply360/sdk`) and is the preferred
+client for production integrations: it covers the same API with
+first-class Idempotency-Key support. The swap-in point is isolated in
 `src/simply360Client.js`.
 
 ## Contributing
